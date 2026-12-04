@@ -7,7 +7,7 @@
 <p>
   <img src="https://img.shields.io/badge/REPOSITORY-SOLQUANT-6f42c1?style=for-the-badge" alt="Repository" />
   <img src="https://img.shields.io/badge/TICKER-%24SQT-10b981?style=for-the-badge" alt="Ticker SQT" />
-  <img src="https://img.shields.io/badge/DEVELOPER-GRYPHON--EDM-d63384?style=for-the-badge" alt="Developer" />
+  <img src="https://img.shields.io/badge/DEVELOPER-WERETUNA-d63384?style=for-the-badge" alt="Developer" />
 </p>
 <p>
   <img src="https://img.shields.io/badge/CRYPTOGRAPHY-POST--QUANTUM%20(ML--DSA%20%2F%20SLH--DSA)-6f42c1?style=for-the-badge" alt="Post-Quantum" />
