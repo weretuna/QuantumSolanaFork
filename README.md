@@ -224,6 +224,16 @@ Tested on a 32-core AMD EPYC 9354P + NVIDIA L40S validator node (`QTx-v2` witnes
 
 ---
 
+Solana Donation Wallet
+
+<div align="center">
+
+Support The Team
+
+JAb798ehMMFiqi3xQXzB1tHqn4JCvZ7LG9GebN2pcs98
+
+</div>
+
 ## ✦ License ✦
 
 Distributed under the **Apache-2.0 License**. Built by **Gryphon-EDM**.
